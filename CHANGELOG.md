@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## v2.1.0 (2026-12-26)
+
+- stop turning off `no-loss-of-precision`, `no-loop-func` and `no-restricted-imports`, the core rules now support typescript ([2b85888](https://github.com/sibiraj-s/eslint-config-ts-compat/commit/2b85888))
+- turn off `consistent-return` and `no-unused-private-class-members` ([2b85888](https://github.com/sibiraj-s/eslint-config-ts-compat/commit/2b85888))
+- add test to keep rules in sync with typescript-eslint ([2b85888](https://github.com/sibiraj-s/eslint-config-ts-compat/commit/2b85888))
+
 ## v2.0.0 (2024-08-08)
 
 - update typescript-eslint to v8 stable ([75046e7](https://github.com/sibiraj-s/eslint-config-ts-compat/commit/75046e7))
