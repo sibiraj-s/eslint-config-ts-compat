@@ -29,6 +29,11 @@ export default {
     // https://typescript-eslint.io/rules/comma-spacing
     'comma-spacing': 'off',
 
+    // require `return` statements to either always or never specify values
+    // https://eslint.org/docs/rules/consistent-return
+    // https://typescript-eslint.io/rules/consistent-return
+    'consistent-return': 'off',
+
     // enforce default parameters to be last
     // https://eslint.org/docs/rules/default-param-last
     // https://typescript-eslint.io/rules/default-param-last
@@ -122,16 +127,6 @@ export default {
     // https://typescript-eslint.io/rules/no-invalid-this
     'no-invalid-this': 'off',
 
-    // disallow function declarations that contain unsafe references inside loop statements
-    // https://eslint.org/docs/rules/no-loop-func
-    // https://typescript-eslint.io/rules/no-loop-func
-    'no-loop-func': 'off',
-
-    // disallow literal numbers that lose precision
-    // https://eslint.org/docs/rules/no-loss-of-precision
-    // https://typescript-eslint.io/rules/no-loss-of-precision
-    'no-loss-of-precision': 'off',
-
     // disallow magic numbers
     // https://eslint.org/docs/rules/no-magic-numbers
     // https://typescript-eslint.io/rules/no-magic-numbers
@@ -141,11 +136,6 @@ export default {
     // https://eslint.org/docs/rules/no-redeclare
     // https://typescript-eslint.io/rules/no-redeclare
     'no-redeclare': 'off',
-
-    // disallow specified modules when loaded by import
-    // https://eslint.org/docs/rules/no-restricted-imports
-    // https://typescript-eslint.io/rules/no-restricted-imports
-    'no-restricted-imports': 'off',
 
     // disallow unnecessary `return await`
     // https://eslint.org/docs/rules/no-return-await
@@ -159,7 +149,7 @@ export default {
 
     // disallow throwing literals as exceptions
     // https://eslint.org/docs/rules/no-throw-literal
-    // https://typescript-eslint.io/rules/no-throw-literal
+    // https://typescript-eslint.io/rules/only-throw-error
     'no-throw-literal': 'off',
 
     // disallow Undeclared Variables
@@ -170,6 +160,11 @@ export default {
     // https://eslint.org/docs/rules/no-unused-expressions
     // https://typescript-eslint.io/rules/no-unused-expressions
     'no-unused-expressions': 'off',
+
+    // disallow unused private class members
+    // https://eslint.org/docs/rules/no-unused-private-class-members
+    // https://typescript-eslint.io/rules/no-unused-private-class-members
+    'no-unused-private-class-members': 'off',
 
     // disallow unused variables
     // https://eslint.org/docs/rules/no-unused-vars

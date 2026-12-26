@@ -25,7 +25,7 @@
   ],
   "scripts": {
     "lint": "eslint .",
-    "test": "npm run lint",
+    "test": "npm run lint && node --test test/*.test.js",
     "prepare": "is-ci || husky"
   },
   "peerDependencies": {
